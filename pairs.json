@@ -1,0 +1,736 @@
+{
+  "pairs": [
+    {
+      "polymarket_slug": "mls-dcu-orl-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25DCUORL-DCU",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25DCUORL-ORL",
+      "event_start_unix": 1777159800
+    },
+    {
+      "polymarket_slug": "mls-clb-phi-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25CLBPHI-CLB",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25CLBPHI-PHI",
+      "event_start_unix": 1777159800
+    },
+    {
+      "polymarket_slug": "mls-chi-skc-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25CHISKC-CHI",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25CHISKC-SKC",
+      "event_start_unix": 1777163400
+    },
+    {
+      "polymarket_slug": "mls-sea-dal-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25SEADAL-SEA",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25SEADAL-DAL",
+      "event_start_unix": 1777170600
+    },
+    {
+      "polymarket_slug": "mls-lag-rsl-2026-04-26",
+      "kalshi_ticker": "KXMLSGAME-26APR26LAGRSL-LAG",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR26LAGRSL-RSL",
+      "event_start_unix": 1777244400
+    },
+    {
+      "polymarket_slug": "mls-skc-sea-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02SKCSEA-SKC",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02SKCSEA-SEA",
+      "event_start_unix": 1777746600
+    },
+    {
+      "polymarket_slug": "mls-rsl-por-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02RSLPOR-RSL",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02RSLPOR-POR",
+      "event_start_unix": 1777753800
+    },
+    {
+      "polymarket_slug": "mls-mia-orl-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02MIAORL-MIA",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02MIAORL-ORL",
+      "event_start_unix": 1777762800
+    },
+    {
+      "polymarket_slug": "mls-clb-min-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02CLBMIN-CLB",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02CLBMIN-MIN",
+      "event_start_unix": 1777764600
+    },
+    {
+      "polymarket_slug": "nhl-dal-min-2026-04-25",
+      "kalshi_ticker": "KXNHLGAME-26APR25DALMIN-DAL",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR25DALMIN-MIN",
+      "event_start_unix": 1777152600
+    },
+    {
+      "polymarket_slug": "nhl-pit-phi-2026-04-25",
+      "kalshi_ticker": "KXNHLGAME-26APR25PITPHI-PIT",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR25PITPHI-PHI",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "nhl-buf-bos-2026-04-26",
+      "kalshi_ticker": "KXNHLGAME-26APR26BUFBOS-BUF",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR26BUFBOS-BOS",
+      "event_start_unix": 1777226400
+    },
+    {
+      "polymarket_slug": "nhl-tb-mon-2026-04-26",
+      "kalshi_ticker": "KXNHLGAME-26APR26TBMTL-TB",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR26TBMTL-MTL",
+      "event_start_unix": 1777244400
+    },
+    {
+      "polymarket_slug": "nhl-edm-ana-2026-04-26",
+      "kalshi_ticker": "KXNHLGAME-26APR26EDMANA-EDM",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR26EDMANA-ANA",
+      "event_start_unix": 1777253400
+    },
+    {
+      "polymarket_slug": "lol-ns-gen-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260600GENNS-NS",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260600GENNS-GEN",
+      "event_start_unix": 1777197600
+    },
+    {
+      "polymarket_slug": "mlb-col-nym-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251610COLNYM-COL",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251610COLNYM-NYM",
+      "event_start_unix": 1777147800
+    },
+    {
+      "polymarket_slug": "mlb-nyy-hou-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251910NYYHOU-NYY",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251910NYYHOU-HOU",
+      "event_start_unix": 1777158600
+    },
+    {
+      "polymarket_slug": "mlb-laa-kc-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251910LAAKC-LAA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251910LAAKC-KC",
+      "event_start_unix": 1777158600
+    },
+    {
+      "polymarket_slug": "mlb-pit-mil-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251910PITMIL-PIT",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251910PITMIL-MIL",
+      "event_start_unix": 1777158600
+    },
+    {
+      "polymarket_slug": "mlb-phi-atl-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251915PHIATL-PHI",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251915PHIATL-ATL",
+      "event_start_unix": 1777158900
+    },
+    {
+      "polymarket_slug": "mlb-det-cin-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251915DETCIN-DET",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251915DETCIN-CIN",
+      "event_start_unix": 1777158900
+    },
+    {
+      "polymarket_slug": "mlb-chc-lad-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251915CHCLAD-CHC",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251915CHCLAD-LAD",
+      "event_start_unix": 1777158900
+    },
+    {
+      "polymarket_slug": "nba-nyk-atl-2026-04-25",
+      "kalshi_ticker": "KXNBAGAME-26APR25NYKATL-NYK",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR25NYKATL-ATL",
+      "event_start_unix": 1777154400
+    },
+    {
+      "polymarket_slug": "nba-den-min-2026-04-25",
+      "kalshi_ticker": "KXNBAGAME-26APR25DENMIN-DEN",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR25DENMIN-MIN",
+      "event_start_unix": 1777163400
+    },
+    {
+      "polymarket_slug": "lol-up-lgd-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260500LGDUP-UP",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260500LGDUP-LGD",
+      "event_start_unix": 1777194000
+    },
+    {
+      "polymarket_slug": "lol-wb-blg-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260700BLGWB-WB",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260700BLGWB-BLG",
+      "event_start_unix": 1777201200
+    },
+    {
+      "polymarket_slug": "lol-t1a-foxy-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260000FOXYT1A-T1A",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260000FOXYT1A-FOXY",
+      "event_start_unix": 1777176000
+    },
+    {
+      "polymarket_slug": "lol-shg-dcg-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260500DCGSHG-SHG",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260500DCGSHG-DCG",
+      "event_start_unix": 1777194000
+    },
+    {
+      "polymarket_slug": "lol-mvk-cfo-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260730CFOMVK-MVK",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260730CFOMVK-CFO",
+      "event_start_unix": 1777203000
+    },
+    {
+      "polymarket_slug": "lol-wb-tes-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR280700TESWB-WB",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR280700TESWB-TES",
+      "event_start_unix": 1777374000
+    },
+    {
+      "polymarket_slug": "lol-c9-sr-2026-04-25",
+      "kalshi_ticker": "KXLOLGAME-26APR251900SRC9-C9",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR251900SRC9-SR",
+      "event_start_unix": 1777158000
+    },
+    {
+      "polymarket_slug": "lol-ly-dsg-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261600DSGLY-LY",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261600DSGLY-DSG",
+      "event_start_unix": 1777233600
+    },
+    {
+      "polymarket_slug": "mlb-phi-atl-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261335PHIATL-PHI",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261335PHIATL-ATL",
+      "event_start_unix": 1777224900
+    },
+    {
+      "polymarket_slug": "mlb-bos-bal-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261335BOSBAL-BOS",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261335BOSBAL-BAL",
+      "event_start_unix": 1777224900
+    },
+    {
+      "polymarket_slug": "mlb-cle-tor-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261337CLETOR-CLE",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261337CLETOR-TOR",
+      "event_start_unix": 1777225020
+    },
+    {
+      "polymarket_slug": "mlb-det-cin-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261340DETCIN-DET",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261340DETCIN-CIN",
+      "event_start_unix": 1777225200
+    },
+    {
+      "polymarket_slug": "mlb-col-nym-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261340COLNYM-COL",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261340COLNYM-NYM",
+      "event_start_unix": 1777225200
+    },
+    {
+      "polymarket_slug": "mlb-min-tb-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261340MINTB-MIN",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261340MINTB-TB",
+      "event_start_unix": 1777225200
+    },
+    {
+      "polymarket_slug": "mlb-wsh-cws-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261410WSHCWS-WSH",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261410WSHCWS-CWS",
+      "event_start_unix": 1777227000
+    },
+    {
+      "polymarket_slug": "mlb-nyy-hou-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261410NYYHOU-NYY",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261410NYYHOU-HOU",
+      "event_start_unix": 1777227000
+    },
+    {
+      "polymarket_slug": "mlb-pit-mil-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261410PITMIL-PIT",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261410PITMIL-MIL",
+      "event_start_unix": 1777227000
+    },
+    {
+      "polymarket_slug": "mlb-sea-stl-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261415SEASTL-SEA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261415SEASTL-STL",
+      "event_start_unix": 1777227300
+    },
+    {
+      "polymarket_slug": "mlb-mia-sf-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261605MIASF-MIA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261605MIASF-SF",
+      "event_start_unix": 1777233900
+    },
+    {
+      "polymarket_slug": "mlb-chc-lad-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261610CHCLAD-CHC",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261610CHCLAD-LAD",
+      "event_start_unix": 1777234200
+    },
+    {
+      "polymarket_slug": "mlb-laa-kc-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261920LAAKC-LAA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261920LAAKC-KC",
+      "event_start_unix": 1777245600
+    },
+    {
+      "polymarket_slug": "nba-cle-tor-2026-04-26",
+      "kalshi_ticker": "KXNBAGAME-26APR26CLETOR-CLE",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR26CLETOR-TOR",
+      "event_start_unix": 1777222800
+    },
+    {
+      "polymarket_slug": "nba-sas-por-2026-04-26",
+      "kalshi_ticker": "KXNBAGAME-26APR26SASPOR-SAS",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR26SASPOR-POR",
+      "event_start_unix": 1777231800
+    },
+    {
+      "polymarket_slug": "nba-lal-hou-2026-04-26",
+      "kalshi_ticker": "KXNBAGAME-26APR26LALHOU-LAL",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR26LALHOU-HOU",
+      "event_start_unix": 1777253400
+    },
+    {
+      "polymarket_slug": "nba-bos-phi-2026-04-26",
+      "kalshi_ticker": "KXNBAGAME-26APR26BOSPHI-BOS",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR26BOSPHI-PHI",
+      "event_start_unix": 1777244400
+    },
+    {
+      "polymarket_slug": "lol-fur-lll-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261200LLLFUR-FUR",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261200LLLFUR-LLL",
+      "event_start_unix": 1777219200
+    },
+    {
+      "polymarket_slug": "lol-lev-vks-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261500VKSLEV-LEV",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261500VKSLEV-VKS",
+      "event_start_unix": 1777230000
+    },
+    {
+      "polymarket_slug": "lol-shft-navi-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261045NAVISHFT-SHFT",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261045NAVISHFT-NAVI",
+      "event_start_unix": 1777215600
+    },
+    {
+      "polymarket_slug": "lol-kc-fnc-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261230FNCKC-KC",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261230FNCKC-FNC",
+      "event_start_unix": 1777226400
+    },
+    {
+      "polymarket_slug": "mlb-tb-cle-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR271810TBCLE-TB",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR271810TBCLE-CLE",
+      "event_start_unix": 1777327800
+    },
+    {
+      "polymarket_slug": "mlb-stl-pit-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR271840STLPIT-STL",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR271840STLPIT-PIT",
+      "event_start_unix": 1777329600
+    },
+    {
+      "polymarket_slug": "mlb-bos-tor-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR271907BOSTOR-BOS",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR271907BOSTOR-TOR",
+      "event_start_unix": 1777331220
+    },
+    {
+      "polymarket_slug": "mlb-laa-cws-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR271940LAACWS-LAA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR271940LAACWS-CWS",
+      "event_start_unix": 1777333200
+    },
+    {
+      "polymarket_slug": "mlb-sea-min-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR271940SEAMIN-SEA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR271940SEAMIN-MIN",
+      "event_start_unix": 1777333200
+    },
+    {
+      "polymarket_slug": "mlb-nyy-tex-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR272005NYYTEX-NYY",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR272005NYYTEX-TEX",
+      "event_start_unix": 1777334700
+    },
+    {
+      "polymarket_slug": "mlb-chc-sd-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR272140CHCSD-CHC",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR272140CHCSD-SD",
+      "event_start_unix": 1777340400
+    },
+    {
+      "polymarket_slug": "mlb-mia-lad-2026-04-27",
+      "kalshi_ticker": "KXMLBGAME-26APR272210MIALAD-MIA",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR272210MIALAD-LAD",
+      "event_start_unix": 1777342200
+    },
+    {
+      "polymarket_slug": "nba-min-den-2026-04-27",
+      "kalshi_ticker": "KXNBAGAME-26APR27MINDEN-MIN",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR27MINDEN-DEN",
+      "event_start_unix": 1777343400
+    },
+    {
+      "polymarket_slug": "nba-det-orl-2026-04-27",
+      "kalshi_ticker": "KXNBAGAME-26APR27DETORL-DET",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR27DETORL-ORL",
+      "event_start_unix": 1777334400
+    },
+    {
+      "polymarket_slug": "nba-okc-phx-2026-04-27",
+      "kalshi_ticker": "KXNBAGAME-26APR27OKCPHX-OKC",
+      "kalshi_ticker_alt": "KXNBAGAME-26APR27OKCPHX-PHX",
+      "event_start_unix": 1777339800
+    },
+    {
+      "polymarket_slug": "mlb-tb-cle-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281810TBCLE-TB",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281810TBCLE-CLE",
+      "event_start_unix": 1777414200
+    },
+    {
+      "polymarket_slug": "mlb-hou-bal-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281835HOUBAL-HOU",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281835HOUBAL-BAL",
+      "event_start_unix": 1777415700
+    },
+    {
+      "polymarket_slug": "mlb-col-cin-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281840COLCIN-COL",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281840COLCIN-CIN",
+      "event_start_unix": 1777416000
+    },
+    {
+      "polymarket_slug": "mlb-sf-phi-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281840SFPHI-SF",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281840SFPHI-PHI",
+      "event_start_unix": 1777416000
+    },
+    {
+      "polymarket_slug": "mlb-stl-pit-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281840STLPIT-STL",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281840STLPIT-PIT",
+      "event_start_unix": 1777416000
+    },
+    {
+      "polymarket_slug": "mlb-bos-tor-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281907BOSTOR-BOS",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281907BOSTOR-TOR",
+      "event_start_unix": 1777417620
+    },
+    {
+      "polymarket_slug": "mlb-wsh-nym-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281910WSHNYM-WSH",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281910WSHNYM-NYM",
+      "event_start_unix": 1777417800
+    },
+    {
+      "polymarket_slug": "mlb-det-atl-2026-04-28",
+      "kalshi_ticker": "KXMLBGAME-26APR281915DETATL-DET",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR281915DETATL-ATL",
+      "event_start_unix": 1777418100
+    },
+    {
+      "polymarket_slug": "lol-dkc-nsea-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR270300NSEADKC-DKC",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR270300NSEADKC-NSEA",
+      "event_start_unix": 1777273200
+    },
+    {
+      "polymarket_slug": "lol-dnsc-genga-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR270500GENGADNSC-DNSC",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR270500GENGADNSC-GENGA",
+      "event_start_unix": 1777280400
+    },
+    {
+      "polymarket_slug": "lol-foxy-drxc-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR280400DRXCFOXY-FOXY",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR280400DRXCFOXY-DRXC",
+      "event_start_unix": 1777363200
+    },
+    {
+      "polymarket_slug": "lol-ktc-t1a-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR280600T1AKTC-KTC",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR280600T1AKTC-T1A",
+      "event_start_unix": 1777370400
+    },
+    {
+      "polymarket_slug": "lol-nerd-rmd-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR271600RMDNERD-NERD",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR271600RMDNERD-RMD",
+      "event_start_unix": 1777320000
+    },
+    {
+      "polymarket_slug": "mls-mia-ner-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25MIANE-MIA",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25MIANE-NE",
+      "event_start_unix": 1777159800
+    },
+    {
+      "polymarket_slug": "mls-stl-sje-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25STLSJ-STL",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25STLSJ-SJ",
+      "event_start_unix": 1777163400
+    },
+    {
+      "polymarket_slug": "mls-sdg-por-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25SDPOR-SD",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25SDPOR-POR",
+      "event_start_unix": 1777167000
+    },
+    {
+      "polymarket_slug": "mls-tor-sje-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02TORSJ-TOR",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02TORSJ-SJ",
+      "event_start_unix": 1777741200
+    },
+    {
+      "polymarket_slug": "mls-nyr-dal-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02NYRBDAL-NYRB",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02NYRBDAL-DAL",
+      "event_start_unix": 1777764600
+    },
+    {
+      "polymarket_slug": "mls-ner-clt-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02NECLT-NE",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02NECLT-CLT",
+      "event_start_unix": 1777764600
+    },
+    {
+      "polymarket_slug": "nhl-col-lak-2026-04-26",
+      "kalshi_ticker": "KXNHLGAME-26APR26COLLA-COL",
+      "kalshi_ticker_alt": "KXNHLGAME-26APR26COLLA-LA",
+      "event_start_unix": 1777235400
+    },
+    {
+      "polymarket_slug": "lol-t1-fox1-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR260400FOXT1-T1",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR260400FOXT1-FOX",
+      "event_start_unix": 1777190400
+    },
+    {
+      "polymarket_slug": "lol-ig1-al-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR280500ALIG-IG",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR280500ALIG-AL",
+      "event_start_unix": 1777366800
+    },
+    {
+      "polymarket_slug": "lol-tl2-sen-2026-04-26",
+      "kalshi_ticker": "KXLOLGAME-26APR261900SENTL-TL",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR261900SENTL-SEN",
+      "event_start_unix": 1777244400
+    },
+    {
+      "polymarket_slug": "lol-fly-tl2-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR281400TLFLY-FLY",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR281400TLFLY-TL",
+      "event_start_unix": 1777399200
+    },
+    {
+      "polymarket_slug": "lol-bro1-hle-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR270100HLEBRO-BRO",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR270100HLEBRO-HLE",
+      "event_start_unix": 1777266000
+    },
+    {
+      "polymarket_slug": "lol-g2nord-ewi-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR271100EWIG2N-G2N",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR271100EWIG2N-EWI",
+      "event_start_unix": 1777302000
+    },
+    {
+      "polymarket_slug": "lol-use1-khk-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR271300KHKUSE-USE",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR271300KHKUSE-KHK",
+      "event_start_unix": 1777309200
+    },
+    {
+      "polymarket_slug": "lol-pnga-ts3-2026-04-27",
+      "kalshi_ticker": "KXLOLGAME-26APR271900TSPNGA-PNGA",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR271900TSPNGA-TS",
+      "event_start_unix": 1777330800
+    },
+    {
+      "polymarket_slug": "lol-fec-ban2-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR281300BANFEC-FEC",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR281300BANFEC-BAN",
+      "event_start_unix": 1777395600
+    },
+    {
+      "polymarket_slug": "lol-ouat-dyn1-2026-04-28",
+      "kalshi_ticker": "KXLOLGAME-26APR281400DYNOUAT-OUAT",
+      "kalshi_ticker_alt": "KXLOLGAME-26APR281400DYNOUAT-DYN",
+      "event_start_unix": 1777399200
+    },
+    {
+      "polymarket_slug": "dota2-aur1-flc-2026-04-26",
+      "kalshi_ticker": "KXDOTA2GAME-26APR260400FLCAUR-AUR",
+      "kalshi_ticker_alt": "KXDOTA2GAME-26APR260400FLCAUR-FLC",
+      "event_start_unix": 1777190400
+    },
+    {
+      "polymarket_slug": "atp-grieksp-musetti-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26GRIMUS-GRI",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26GRIMUS-MUS",
+      "event_start_unix": 1777199400
+    },
+    {
+      "polymarket_slug": "atp-lehecka-michels-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26LEHMIC-LEH",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26LEHMIC-MIC",
+      "event_start_unix": 1777194000
+    },
+    {
+      "polymarket_slug": "atp-fils-nava-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26FILNAV-FIL",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26FILNAV-NAV",
+      "event_start_unix": 1777204800
+    },
+    {
+      "polymarket_slug": "atp-prizmic-etcheve-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26PRIETC-PRI",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26PRIETC-ETC",
+      "event_start_unix": 1777199400
+    },
+    {
+      "polymarket_slug": "atp-kopriva-rinderk-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26KOPRIN-KOP",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26KOPRIN-RIN",
+      "event_start_unix": 1777222800
+    },
+    {
+      "polymarket_slug": "atp-fonseca-jodar-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26FONJOD-FON",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26FONJOD-JOD",
+      "event_start_unix": 1777231800
+    },
+    {
+      "polymarket_slug": "atp-norrie-tirante-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26NORTIR-NOR",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26NORTIR-TIR",
+      "event_start_unix": 1777217400
+    },
+    {
+      "polymarket_slug": "mls-nas-clt-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25NSHCLT-NSH",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25NSHCLT-CLT",
+      "event_start_unix": 1777163400
+    },
+    {
+      "polymarket_slug": "mls-phi-nas-2026-05-02",
+      "kalshi_ticker": "KXMLSGAME-26MAY02PHINSH-PHI",
+      "kalshi_ticker_alt": "KXMLSGAME-26MAY02PHINSH-NSH",
+      "event_start_unix": 1777764600
+    },
+    {
+      "polymarket_slug": "atp-sinner-moeller-2026-04-26",
+      "kalshi_ticker": "KXATPMATCH-26APR26SINMOL-SIN",
+      "kalshi_ticker_alt": "KXATPMATCH-26APR26SINMOL-MOL",
+      "event_start_unix": 1777212000
+    },
+    {
+      "polymarket_slug": "mlb-sd-ari-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251805SDAZ-SD",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251805SDAZ-AZ",
+      "event_start_unix": 1777154700
+    },
+    {
+      "polymarket_slug": "mlb-sd-ari-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261605SDAZ-SD",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261605SDAZ-AZ",
+      "event_start_unix": 1777233900
+    },
+    {
+      "polymarket_slug": "crint-bgd-nzl-2026-04-27",
+      "kalshi_ticker": "KXT20MATCH-26APR27NZBAN-BAN",
+      "kalshi_ticker_alt": "KXT20MATCH-26APR27NZBAN-NZ",
+      "event_start_unix": 1777287600
+    },
+    {
+      "polymarket_slug": "mls-fcc-nyr-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25CINNYRB-CIN",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25CINNYRB-NYRB",
+      "event_start_unix": 1777159800
+    },
+    {
+      "polymarket_slug": "mls-aus-hou-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25ATXHOU-ATX",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25ATXHOU-HOU",
+      "event_start_unix": 1777163400
+    },
+    {
+      "polymarket_slug": "wta-siniako-mcnally-2026-04-26",
+      "kalshi_ticker": "KXWTAMATCH-26APR26SINMCC-SIN",
+      "kalshi_ticker_alt": "KXWTAMATCH-26APR26SINMCC-MCC",
+      "event_start_unix": 1777194000
+    },
+    {
+      "polymarket_slug": "mls-vwh-col-2026-04-25",
+      "kalshi_ticker": "KXMLSGAME-26APR25VANCOL-VAN",
+      "kalshi_ticker_alt": "KXMLSGAME-26APR25VANCOL-COL",
+      "event_start_unix": 1777170600
+    },
+    {
+      "polymarket_slug": "ufc-dav3-adr8-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25GRALUN-GRA",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25GRALUN-LUN",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "mlb-oak-tex-2026-04-25",
+      "kalshi_ticker": "KXMLBGAME-26APR251905ATHTEX-ATH",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR251905ATHTEX-TEX",
+      "event_start_unix": 1777158300
+    },
+    {
+      "polymarket_slug": "mlb-oak-tex-2026-04-26",
+      "kalshi_ticker": "KXMLBGAME-26APR261435ATHTEX-ATH",
+      "kalshi_ticker_alt": "KXMLBGAME-26APR261435ATHTEX-TEX",
+      "event_start_unix": 1777228500
+    },
+    {
+      "polymarket_slug": "ufc-alj-you-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25STEZAL-STE",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25STEZAL-ZAL",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "ufc-eri15-rod1-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25VIEMCC-MCC",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25VIEMCC-VIE",
+      "event_start_unix": 1777150800
+    },
+    {
+      "polymarket_slug": "ufc-rao-mon1-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25JACBAR-BAR",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25JACBAR-JAC",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "ufc-sed-jac22-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25MCVDUM-DUM",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25MCVDUM-MCV",
+      "event_start_unix": 1777150800
+    },
+    {
+      "polymarket_slug": "ufc-ale-raf3-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25GARHER-HER",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25GARHER-GAR",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "ufc-rya1-mar90-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25BUCSPA-SPA",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25BUCSPA-BUC",
+      "event_start_unix": 1777161600
+    },
+    {
+      "polymarket_slug": "ufc-jos13-nor1-2026-04-25",
+      "kalshi_ticker": "KXUFCFIGHT-26APR25DUMEDW-EDW",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26APR25DUMEDW-DUM",
+      "event_start_unix": 1777161600
+    }
+  ]
+}

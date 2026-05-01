@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://trading-api.kalshi.com/trade-api/v2/markets?limit=3\")",
+      "Bash(curl -s \"https://api.elections.kalshi.com/trade-api/v2/markets?limit=3\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?limit=3&active=true&closed=false&category=sports\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?limit=5&active=true&closed=false&tag=sports\")",
+      "Bash(python3 -c \":*)"
+    ]
+  }
+}

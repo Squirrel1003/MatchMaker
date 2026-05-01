@@ -1,0 +1,17 @@
+{
+  "pairs": [
+    {
+      "polymarket_slug": "ufc-bru15-ale57-2026-03-28",
+      "kalshi_ticker": "KXUFCFIGHT-26MAR28THABRA-BRA",
+      "kalshi_ticker_alt": "KXUFCFIGHT-26MAR28THABRA-THA",
+      "event_start_unix": 1774731600
+    },
+    {
+      "polymarket_slug": "lol-sk-th-2026-03-29",
+      "kalshi_ticker": "KXLOLGAME-26MAR29THSK-SK",
+      "kalshi_ticker_alt": "KXLOLGAME-26MAR29THSK-TH",
+      "event_start_unix": 1774803600
+    }
+
+  ]
+}
